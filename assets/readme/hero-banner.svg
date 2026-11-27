@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
   <defs>
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0B1220"/>
-      <stop offset="50%" style="stop-color:#0D1B2A"/>
+      <stop offset="0%" style="stop-color:#0A1220"/>
+      <stop offset="50%" style="stop-color:#0D1A2A"/>
       <stop offset="100%" style="stop-color:#112240"/>
     </linearGradient>
     <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -40,7 +40,7 @@
 
   <!-- Background -->
   <rect width="1200" height="280" fill="url(#bgGradient)"/>
-  <rect width="1200" height="280" fill="url(#gridPattern)" opacity="0.6"/>
+  <rect width="1200" height="280" fill="url(#gridPattern)" opacity="0.5"/>
 
   <!-- Ambient glows -->
   <ellipse cx="150" cy="140" rx="200" ry="120" fill="url(#glowCore)"/>
@@ -107,7 +107,7 @@
 
   <!-- Subtitle -->
   <text x="600" y="142" font-family="system-ui, sans-serif" font-size="16" fill="#8A9BB0" text-anchor="middle" font-weight="400" letter-spacing="0.5">
-    Digital Twin for CSS &amp; SRP Optimization &amp;#8212; Heavy Oil Wells, Baghewala Field
+    Digital Twin for CSS &amp; SRP Optimization &amp;#x2014; Heavy Oil Wells, Baghewala Field
   </text>
 
   <!-- Badges -->
