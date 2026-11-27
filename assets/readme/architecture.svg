@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A1018"/>
+      <stop offset="100%" style="stop-color:#0D1B2A"/>
+    </linearGradient>
+    <linearGradient id="frontendGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A2A40"/>
+      <stop offset="100%" style="stop-color:#0F1A2A"/>
+    </linearGradient>
+    <linearGradient id="backendGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A3A2A"/>
+      <stop offset="100%" style="stop-color:#0F2A1A"/>
+    </linearGradient>
+    <linearGradient id="pipelineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2A2A1A"/>
+      <stop offset="100%" style="stop-color:#1A1A0F"/>
+    </linearGradient>
+    <linearGradient id="dataGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2A1A2A"/>
+      <stop offset="100%" style="stop-color:#1A0F1A"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00D4E6"/>
+      <stop offset="100%" style="stop-color:#00F5A0"/>
+    </linearGradient>
+    <linearGradient id="thermalArrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF8C00"/>
+      <stop offset="100%" style="stop-color:#FFD700"/>
+    </linearGradient>
+    <filter id="boxShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrowHead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L10,3.5 L0,7 Z" fill="url(#arrowGrad)"/>
+    </marker>
+    <marker id="thermalArrowHead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L10,3.5 L0,7 Z" fill="url(#thermalArrowGrad)"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="700" fill="url(#bgGrad)"/>
+  <rect width="1000" height="700" fill="url(#gridPattern)" opacity="0.3"/>
+
+  <!-- Title -->
+  <text x="500" y="40" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="white" text-anchor="middle">SYSTEM ARCHITECTURE</text>
+  <text x="500" y="62" font-family="system-ui, sans-serif" font-size="12" fill="#6A7A8A" text-anchor="middle">Implemented components only &amp;#8212; planned extensions shown as dashed outlines</text>
+
+  <!-- FRONTEND LAYER -->
+  <g filter="url(#boxShadow)">
+    <rect x="50" y="90" width="420" height="160" rx="12" fill="url(#frontendGrad)" stroke="#00D4E6" stroke-width="1.5" opacity="0.9"/>
+    <text x="260" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#00D4E6" text-anchor="middle">FRONTEND (React 19 + TypeScript)</text>
+    <line x1="70" y1="130" x2="450" y2="130" stroke="#00D4E6" stroke-width="1" opacity="0.3"/>
+
+    <g font-family="system-ui, sans-serif" font-size="11" fill="#C0D0E0" text-anchor="middle">
+      <text x="140" y="158">Dashboard</text>
+      <text x="340" y="158">Simulation</text>
+      <text x="140" y="182">Prediction</text>
+      <text x="340" y="182">Optimization</text>
+      <text x="140" y="206">Model Status</text>
+      <text x="340" y="206">Data Policy</text>
+    </g>
+
+    <g font-family="system-ui, sans-serif" font-size="9" fill="#6A8A9A" text-anchor="middle">
+      <text x="140" y="172">TanStack Query</text>
+      <text x="340" y="172">Recharts</text>
+      <text x="140" y="196">Axios</text>
+      <text x="340" y="196">Lucide Icons</text>
+      <text x="140" y="220">Zustand-like</text>
+      <text x="340" y="220">Context API</text>
+    </g>
+  </g>
+
+  <!-- BACKEND LAYER -->
+  <g filter="url(#boxShadow)">
+    <rect x="530" y="90" width="420" height="160" rx="12" fill="url(#backendGrad)" stroke="#00F5A0" stroke-width="1.5" opacity="0.9"/>
+    <text x="740" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#00F5A0" text-anchor="middle">BACKEND (FastAPI + Python)</text>
+    <line x1="550" y1="130" x2="930" y2="130" stroke="#00F5A0" stroke-width="1" opacity="0.3"/>
+
+    <g font-family="system-ui, sans-serif" font-size="11" fill="#B0D0C0" text-anchor="middle">
+      <text x="640" y="158">/api/v1/health</text>
+      <text x="840" y="158">/api/v1/simulation</text>
+      <text x="640" y="182">/api/v1/prediction</text>
+      <text x="840" y="182">/api/v1/optimization</text>
+      <text x="640" y="206">/models/status</text>
+      <text x="840" y="206">Pydantic v2</text>
+    </g>
+
+    <g font-family="system-ui, sans-serif" font-size="9" fill="#6A8A8A" text-anchor="middle">
+      <text x="640" y="172">CORS + lifespan</text>
+      <text x="840" y="172">PipelineEngine</text>
+      <text x="640" y="196">ML models</text>
+      <text x="840" y="196">GridSearchOptimizer</text>
+      <text x="640" y="220">Uvicorn</text>
+      <text x="840" y="220">SQLite/PostgreSQL</text>
+    </g>
+  </g>
+
+  <!-- PIPELINE ENGINE (Central) -->
+  <g filter="url(#boxShadow)">
+    <rect x="200" y="280" width="600" height="300" rx="12" fill="url(#pipelineGrad)" stroke="#FFB800" stroke-width="2" opacity="0.95"/>
+    <text x="500" y="310" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFD700" text-anchor="middle">PHYSICS + ML PIPELINE (PipelineEngine)</text>
+    <line x1="220" y1="320" x2="780" y2="320" stroke="#FFB800" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Pipeline stages -->
+  <g font-family="system-ui, sans-serif" font-size="10">
+    <!-- Stage 1: Thermal -->
+    <g transform="translate(230, 340)">
+      <rect x="0" y="0" width="150" height="70" rx="8" fill="#1A1A0F" stroke="#FF8C00" stroke-width="1.5" opacity="0.9"/>
+      <text x="75" y="22" font-size="11" font-weight="700" fill="#FFD700" text-anchor="middle">1. THERMAL MODEL</text>
+      <text x="75" y="38" font-size="9" fill="#B0A070" text-anchor="middle">Analytical 1D heat</text>
+      <text x="75" y="52" font-size="9" fill="#B0A070" text-anchor="middle">conduction + convection</text>
+      <text x="75" y="66" font-size="8" fill="#8A7A5A" text-anchor="middle">T(r,z,t) field</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 380 375 L 410 375" stroke="url(#thermalArrowGrad)" stroke-width="2" fill="none" marker-end="url(#thermalArrowHead)"/>
+
+    <!-- Stage 2: Viscosity -->
+    <g transform="translate(420, 340)">
+      <rect x="0" y="0" width="150" height="70" rx="8" fill="#1A1A0F" stroke="#FFB800" stroke-width="1.5" opacity="0.9"/>
+      <text x="75" y="22" font-size="11" font-weight="700" fill="#FFD700" text-anchor="middle">2. VISCOSITY MODEL</text>
+      <text x="75" y="38" font-size="9" fill="#B0A070" text-anchor="middle">Modified Andrade /</text>
+      <text x="75" y="52" font-size="9" fill="#B0A070" text-anchor="middle">Arrhenius correlation</text>
+      <text x="75" y="66" font-size="8" fill="#8A7A5A" text-anchor="middle">&amp;#956;(T) [cP]</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 570 375 L 600 375" stroke="url(#thermalArrowGrad)" stroke-width="2" fill="none" marker-end="url(#thermalArrowHead)"/>
+
+    <!-- Stage 3: Wellbore -->
+    <g transform="translate(610, 340)">
+      <rect x="0" y="0" width="150" height="70" rx="8" fill="#1A1A0F" stroke="#FFB800" stroke-width="1.5" opacity="0.9"/>
+      <text x="75" y="22" font-size="11" font-weight="700" fill="#FFD700" text-anchor="middle">3. WELLBORE MODEL</text>
+      <text x="75" y="38" font-size="9" fill="#B0A070" text-anchor="middle">Multiphase flow (HEM)</text>
+      <text x="75" y="52" font-size="9" fill="#B0A070" text-anchor="middle">Pressure drop, holdup</text>
+      <text x="75" y="66" font-size="8" fill="#8A7A5A" text-anchor="middle">p_bh, p_wh, regime</text>
+    </g>
+
+    <!-- Arrow down to SRP -->
+    <path d="M 685 410 L 685 435" stroke="url(#thermalArrowGrad)" stroke-width="2" fill="none" marker-end="url(#thermalArrowHead)"/>
+
+    <!-- Stage 4: SRP Model -->
+    <g transform="translate(610, 435)">
+      <rect x="0" y="0" width="150" height="70" rx="8" fill="#1A1A0F" stroke="#FF8C00" stroke-width="1.5" opacity="0.9"/>
+      <text x="75" y="22" font-size="11" font-weight="700" fill="#FFD700" text-anchor="middle">4. SRP MODEL</text>
+      <text x="75" y="38" font-size="9" fill="#B0A070" text-anchor="middle">Wave equation, rod</text>
+      <text x="75" y="52" font-size="9" fill="#B0A070" text-anchor="middle">dynamics, dyno card</text>
+      <text x="75" y="66" font-size="8" fill="#8A7A5A" text-anchor="middle">Load, fillage, eff.</text>
+    </g>
+
+    <!-- Arrow left to Forecast -->
+    <path d="M 610 470 L 420 470" stroke="url(#arrowGrad)" stroke-width="2" fill="none" marker-end="url(#arrowHead)"/>
+
+    <!-- Stage 5: Forecast (left) -->
+    <g transform="translate(230, 435)">
+      <rect x="0" y="0" width="150" height="70" rx="8" fill="#1A0F1A" stroke="#00D4E6" stroke-width="1.5" opacity="0.9"/>
+      <text x="75" y="22" font-size="11" font-weight="700" fill="#00F5A0" text-anchor="middle">5. PRODUCTION FORECAST</text>
+      <text x="75" y="38" font-size="9" fill="#60B0C0" text-anchor="middle">Arps decline + thermal</text>
+      <text x="75" y="52" font-size="9" fill="#60B0C0" text-anchor="middle">recovery factor</text>
+      <text x="75" y="66" font-size="8" fill="#508A9A" text-anchor="middle">Qo, Qw, Qg [STB/d]</text>
+    </g>
+
+    <!-- Arrow down to Risk -->
+    <path d="M 305 505 L 305 530" stroke="url(#arrowGrad)" stroke-width="2" fill="none" marker-end="url(#arrowHead)"/>
+
+    <!-- Stage 6: Risk -->
+    <g transform="translate(230, 530)">
+      <rect x="0" y="0" width="150" height="40" rx="8" fill="#1A0F1A" stroke="#00D4E6" stroke-width="1.5" opacity="0.9"/>
+      <text x="75" y="22" font-size="11" font-weight="700" fill="#00F5A0" text-anchor="middle">6. RISK MODEL</text>
+      <text x="75" y="34" font-size="9" fill="#60B0C0" text-anchor="middle">Rod float, impact loading, gas lock</text>
+    </g>
+
+    <!-- Stage 7: Optimizer (right side) -->
+    <g transform="translate(770, 340)">
+      <rect x="0" y="0" width="180" height="230" rx="8" fill="#0F1A0F" stroke="#00F5A0" stroke-width="1.5" opacity="0.9" style="stroke-dasharray: 6,4;"/>
+      <text x="90" y="22" font-size="11" font-weight="700" fill="#00F5A0" text-anchor="middle">OPTIMIZER</text>
+      <text x="90" y="36" font-size="9" fill="#60B080" text-anchor="middle">(SciPy Grid Search)</text>
+      <line x1="10" y1="44" x2="170" y2="44" stroke="#00F5A0" stroke-width="1" opacity="0.3"/>
+      <text x="90" y="62" font-size="9" fill="#80C0A0" text-anchor="middle">Variables:</text>
+      <text x="90" y="74" font-size="8" fill="#70A080" text-anchor="middle">CSS: steam rate, quality,</text>
+      <text x="90" y="84" font-size="8" fill="#70A080" text-anchor="middle">inj/soak/prod days</text>
+      <text x="90" y="98" font-size="8" fill="#70A080" text-anchor="middle">SRP: SPM, stroke, VFD</text>
+      <text x="90" y="112" font-size="9" fill="#80C0A0" text-anchor="middle">Objective:</text>
+      <text x="90" y="124" font-size="8" fill="#70A080" text-anchor="middle">Max NPV / oil / min SOR</text>
+      <text x="90" y="138" font-size="9" fill="#80C0A0" text-anchor="middle">Constraints:</text>
+      <text x="90" y="150" font-size="8" fill="#70A080" text-anchor="middle">BHP, rod stress, fillage,</text>
+      <text x="90" y="160" font-size="8" fill="#70A080" text-anchor="middle">risk bounds, equip limits</text>
+      <text x="90" y="178" font-size="9" fill="#80C0A0" text-anchor="middle">Output:</text>
+      <text x="90" y="190" font-size="8" fill="#70A080" text-anchor="middle">Best candidate +</text>
+      <text x="90" y="200" font-size="8" fill="#70A080" text-anchor="middle">explanation</text>
+      <text x="90" y="216" font-size="7" fill="#508060" text-anchor="middle">PROTOTYPE &amp;#8212; demo weights</text>
+    </g>
+
+    <!-- Arrow from pipeline to optimizer -->
+    <path d="M 760 420 L 770 420" stroke="url(#arrowGrad)" stroke-width="2" fill="none" marker-end="url(#arrowHead)" stroke-dasharray="4,4" opacity="0.7"/>
+  </g>
+
+  <!-- DATA LAYER -->
+  <g filter="url(#boxShadow)">
+    <rect x="50" y="600" width="420" height="70" rx="12" fill="url(#dataGrad)" stroke="#FF8C00" stroke-width="1.5" opacity="0.9"/>
+    <text x="260" y="625" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFB800" text-anchor="middle">SYNTHETIC DATA LAYER</text>
+    <text x="260" y="645" font-family="system-ui, sans-serif" font-size="10" fill="#B08060" text-anchor="middle">5 Wells (BW-001..BW-005) • Physics-informed • Reproducible seeds • Explicitly labelled SYNTHETIC</text>
+    <text x="260" y="660" font-family="system-ui, sans-serif" font-size="9" fill="#8A6A5A" text-anchor="middle">Parquet files • ML training data • CSS/SRP history • Well states @ 6hr frequency</text>
+  </g>
+
+  <!-- DATABASE (planned) -->
+  <g filter="url(#boxShadow)">
+    <rect x="530" y="600" width="420" height="70" rx="12" fill="#0A1A1A" stroke="#6A6A6A" stroke-width="1.5" opacity="0.6" style="stroke-dasharray: 6,4;"/>
+    <text x="740" y="625" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#8A8A8A" text-anchor="middle">DATABASE (PostgreSQL &amp;#8212; PLANNED)</text>
+    <text x="740" y="645" font-family="system-ui, sans-serif" font-size="10" fill="#7A7A7A" text-anchor="middle">Wells • Scenarios • Optimization runs • Recommendations • SQLAlchemy + Alembic</text>
+    <text x="740" y="660" font-family="system-ui, sans-serif" font-size="9" fill="#6A6A6A" text-anchor="middle">Currently: SQLite file (dev) • Persistence not fully wired in prototype</text>
+  </g>
+
+  <!-- Connection arrows -->
+  <g stroke="url(#arrowGrad)" stroke-width="2" fill="none" marker-end="url(#arrowHead)" opacity="0.7">
+    <!-- Frontend to Backend -->
+    <path d="M 470 160 L 530 160"/>
+    <!-- Backend to Pipeline -->
+    <path d="M 740 250 L 740 280"/>
+    <!-- Pipeline to Data -->
+    <path d="M 500 580 L 500 600" stroke="url(#thermalArrowGrad)" marker-end="url(#thermalArrowHead)"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(50, 680)" font-family="system-ui, sans-serif" font-size="9">
+    <rect x="0" y="-10" width="18" height="18" rx="3" fill="#1A2A40" stroke="#00D4E6" stroke-width="1.5"/>
+    <text x="25" y="3" fill="#C0D0E0">Frontend (Implemented)</text>
+    <rect x="200" y="-10" width="18" height="18" rx="3" fill="#1A3A2A" stroke="#00F5A0" stroke-width="1.5"/>
+    <text x="225" y="3" fill="#B0D0C0">Backend (Implemented)</text>
+    <rect x="420" y="-10" width="18" height="18" rx="3" fill="#1A1A0F" stroke="#FFB800" stroke-width="2"/>
+    <text x="445" y="3" fill="#D0C070">Pipeline (Implemented)</text>
+    <rect x="630" y="-10" width="18" height="18" rx="3" fill="#1A0F1A" stroke="#00D4E6" stroke-width="1.5"/>
+    <text x="655" y="3" fill="#A0C0D0">ML Models (Implemented)</text>
+    <rect x="820" y="-10" width="18" height="18" rx="3" fill="#0F1A0F" stroke="#00F5A0" stroke-width="1.5" style="stroke-dasharray: 4,3;"/>
+    <text x="845" y="3" fill="#80B090">Optimizer (Implemented)</text>
+    <rect x="80" y="12" width="18" height="18" rx="3" fill="#0A1A1A" stroke="#6A6A6A" stroke-width="1.5" style="stroke-dasharray: 4,3;"/>
+    <text x="105" y="25" fill="#7A7A7A">Database (Planned)</text>
+  </g>
+</svg>
