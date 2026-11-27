@@ -2,6 +2,10 @@
   <img src="assets/readme/hero-banner.svg" alt="THERMALIFT — Digital Twin for CSS & SRP Optimization" width="100%">
 </p>
 
+<p align="center">
+  <strong>🚀 Live Demo: <a href="https://thermalift.netlify.app/">Open THERMALIFT</a></strong>
+</p>
+
 ---
 
 <p align="center">
@@ -10,7 +14,6 @@
 
 <p align="center">
   <a href="https://github.com/om-bhadauria/thermalift"><img alt="Repository" src="https://img.shields.io/badge/GitHub-om--bhadauria%2Fthermalift-181717?logo=github"></a>
-  <a href="https://thermalift.netlify.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-thermalift.netlify.app-00D4E6?logo=netlify"></a>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0.109-009688?logo=fastapi&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black">
@@ -352,7 +355,6 @@ THERMALIFT/
 Developed for **SIH 2026 (Problem Statement SIH26120)** — *Digital Twin for Well-to-Surface Optimization of Cycle Steam Stimulation (CSS) and Sucker Rod Pump (SRP) Operations for Heavy Oil Wells of Baghewala Field.*
 
 **Repository:** https://github.com/om-bhadauria/thermalift
-**Live Demo:** https://thermalift.netlify.app/
 
 ---
 
